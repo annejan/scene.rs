@@ -45,7 +45,7 @@ DB = os.path.join(DATA, "runs.db")
 PHYSICS = [((0, 13, 0), "0.13.0"), ((0, 12, 8), "0.12.8"), ((0, 12, 0), "0.12.0")]
 # The Portals releases on each physics, for the board's picker. The newest goes on until a release
 # changes the physics again.
-RELEASES = {"0.13.0": "0.13.0 to 0.14.0", "0.12.8": "0.12.8", "0.12.0": "0.12.0 to 0.12.7"}
+RELEASES = {"0.13.0": "0.13.0 to 0.14.1", "0.12.8": "0.12.8", "0.12.0": "0.12.0 to 0.12.7"}
 
 # The twenty test chambers, in order: a run through all of them is "the twenty" -- also one
 # that goes on (chamber 21 came with Portals 0.14.0), timed to the twentieth exit.
